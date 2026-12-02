@@ -15,33 +15,6 @@
   AI  ·  Cybersecurity  ·  Open Source   ·   Trading & Developer Tools
 </p>
 
-<p align="center">
-  <a href="https://aethersystems.net/">
-    <img src="./assets/badges/aether-ai.svg" alt="Aether AI — visit the website" width="176" height="36">
-  </a>
-  <a href="https://app.aethersystems.net/">
-    <img src="./assets/badges/app-portal.svg" alt="App Portal — open the Aether workspace" width="176" height="36">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AetherAI3?tab=repositories">
-    <img src="./assets/badges/open-source.svg" alt="Browse my open-source projects" width="176" height="36">
-  </a>
-  <a href="https://aethersites.net/">
-    <img src="./assets/badges/aether-sites.svg" alt="Aether Sites — explore my website collection" width="176" height="36">
-  </a>
-</p>
-
-
-<p align="center">
-  <a href="https://aethersystems.net/aether-online"><img src="./assets/badges/online.svg" alt="Open Aether Online" width="106" height="30"></a>
-  <a href="https://app.aethersystems.net/chat"><img src="./assets/badges/chat.svg" alt="Open Aether Chat" width="106" height="30"></a>
-  <a href="https://app.aethersystems.net/code"><img src="./assets/badges/code.svg" alt="Open Aether Code" width="106" height="30"></a>
-  <a href="https://app.aethersystems.net/design"><img src="./assets/badges/design.svg" alt="Open Aether Design" width="106" height="30"></a>
-  <a href="https://aethersystems.net/ats"><img src="./assets/badges/trading.svg" alt="Explore Aether trading tools" width="106" height="30"></a>
-</p>
-
 <h2 align="center">Predator Strikes</h2>
 
 <p align="center">
