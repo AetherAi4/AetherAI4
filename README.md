@@ -10,16 +10,16 @@
   <a href="https://github.com/AetherAi4/Predator#blu3-watchdog-terminal-demo"><img src="./assets/badges/predator-blu3.png" width="40" height="40" align="middle" alt="Predator BLU3 · Defense and incident response"></a>
 </h1>
 
-**Founder of Aether AI LLC · Gen4 Operator**
+<p align="center"><strong>Founder of Aether AI LLC · Gen4 Operator</strong></p>
 
-I founded Aether AI and lead our work in AI / Quantum systems, cybersecurity, and developer tools. Predator Gen4 is our flagship cybersecurity platform.
+I lead Aether AI’s work in AI, quantum systems, cybersecurity, and developer tools. **Predator Gen4** is our flagship security platform.
 
-<p>
+<p align="center">
   <a href="https://github.com/AetherAi4/Predator#read-the-evidence">
-    <img src="./assets/predator-gen4-banner.png" width="800" alt="Predator Gen4. V17 catalogs 426 research chains across 18 routing categories. The CVE database combines CVE JSON 5.x records with CISA KEV, NVD, and FIRST EPSS enrichment. Authorized offensive security lab demos, local defense and incident response demos, and one qualified offline test repair.">
+    <img src="./assets/predator-gen4-banner.png" width="800" alt="Predator Gen4. The V17 registry catalogs 426 research chains across 18 routing categories. The vulnerability database uses CVE JSON 5.x with CISA KEV, NVD, and FIRST EPSS enrichment. Capabilities include authorized offensive security research, autonomous defense and incident response, and offline repair validation and delivery.">
   </a>
 </p>
 
-I also lead **Model 1 training and self-improvement research**, testing whether verified results improve performance on new cases.
+I lead **Model 1 training and self-improvement research**, testing how verified results improve performance on new cases.
 
-[Aether AI](https://aethersystems.net/) · [Predator results and demos](https://github.com/AetherAi4/Predator#read-the-evidence)
+[Aether AI](https://aethersystems.net/) · [Predator research and demos](https://github.com/AetherAi4/Predator#read-the-evidence)
