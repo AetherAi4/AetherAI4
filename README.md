@@ -12,7 +12,7 @@
 
 **Founder of Aether AI LLC · Gen4 Operator**
 
-I founded Aether AI and lead our work in AI systems, cybersecurity, and developer tools. Predator Gen4 is our flagship cybersecurity platform.
+I founded Aether AI and lead our work in AI / Quantum systems, cybersecurity, and developer tools. Predator Gen4 is our flagship cybersecurity platform.
 
 <p>
   <a href="https://github.com/AetherAi4/Predator#read-the-evidence">
