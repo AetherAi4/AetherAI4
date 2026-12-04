@@ -10,7 +10,7 @@
   <a href="https://github.com/AetherAi4/Predator#blu3-watchdog-terminal-demo"><img src="./assets/badges/predator-blu3.png" width="40" height="40" align="middle" alt="Predator BLU3 · Defense and incident response"></a>
 </h1>
 
-<p align="center"><strong>Founder of Aether AI LLC · Gen4 Operator</strong></p>
+<p align="center"><strong>Founder of Aether AI LLC </strong></p>
 
 I lead Aether AI’s work in AI, quantum systems, cybersecurity, and developer tools. **Predator Gen4** is our flagship security platform.
 
