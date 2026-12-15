@@ -20,6 +20,5 @@ I lead Aether AI’s engineering of AI, quantum systems, security research, bug 
   </a>
 </p>
 
-I lead **Model 1 training and self-improvement research**, testing how verified results improve performance on new cases.
 
 [Aether AI](https://aethersystems.net/) · [Predator research and demos](https://github.com/AetherAi4/Predator#read-the-evidence)
