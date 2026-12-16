@@ -12,7 +12,7 @@
 
 <p align="center"><strong>Founder of Aether AI LLC </strong></p>
 
-I lead Aether AI’s engineering of AI, quantum systems, security research, bug bounties and our open-source developer tools. **Predator Gen4** is our flagship security platform.
+I engineer Aether AI's quantum systems, ai security research, bug bounties and our open-source developer tools. **Predator Gen4** is our flagship security platform.
 
 <p align="center">
   <a href="https://github.com/AetherAi4/Predator#read-the-evidence">
