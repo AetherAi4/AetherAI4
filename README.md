@@ -11,7 +11,7 @@
 </h1>
 
 
-I lead Aether AI's quantum systems engineering, ai security research, bug bounties and our open-source developer tools. **Predator Gen4** is our flagship security platform.
+I engineer quantum systems, ai security research, bug bounties and our maintain Aether's open-source developer tools. **Predator Gen4** is our flagship security platform.
 
 <p align="center">
   <a href="https://github.com/AetherAi4/Predator#read-the-evidence">
