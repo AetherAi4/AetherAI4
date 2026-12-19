@@ -11,7 +11,7 @@
 </h1>
 
 
-i do Ai security research, bug bounties and maintain Aether's open-source developer tools. **Predator Gen4** is our flagship security platform.
+i do ai security research, bug bounties and maintain Aether's open-source developer tools. **Predator Gen4** is our flagship security platform.
 
 <p align="center">
   <a href="https://github.com/AetherAi4/Predator#read-the-evidence">
