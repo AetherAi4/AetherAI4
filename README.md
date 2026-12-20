@@ -13,11 +13,3 @@
 
 i do ai security research, bug bounties and maintain Aether's open-source developer tools. **Predator Gen4** is our flagship security platform.
 
-<p align="center">
-  <a href="https://github.com/AetherAi4/Predator#read-the-evidence">
-    <img src="./assets/predator-gen4-banner.png" width="800" alt="Predator Gen4. The V17 registry catalogs 426 research chains across 18 routing categories. The vulnerability database uses CVE JSON 5.x with CISA KEV, NVD, and FIRST EPSS enrichment. Capabilities include authorized offensive security research, autonomous defense and incident response, and offline repair validation and delivery.">
-  </a>
-</p>
-
-
-[Aether AI](https://aethersystems.net/) · [Predator research and demos](https://github.com/AetherAi4/Predator#read-the-evidence)
