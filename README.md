@@ -9,5 +9,5 @@
   &nbsp;Brandon&nbsp;
   <a href="https://github.com/AetherAi4/Predator#blu3-watchdog-terminal-demo"><img src="./assets/badges/predator-blu3.png" width="40" height="40" align="middle" alt="Predator BLU3 · Defense and incident response"></a>
 </h1>
-
+i do ai security research, bug bounties, esp32 reconnaissance, and maintain opensource developer tools for Aether AI LLC. 
 
