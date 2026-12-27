@@ -12,5 +12,5 @@
 
 
 i do ai security research, bug bounties and maintain Aether's open-source developer tools. **Predator Gen4** is our flagship security platform. 
-</p>  Self-hosted AI agents for authorized penetration testing, OSINT, incident response and offline recovery. Autonomous VM workflows & lab training. Defense & Incident Response. Verify signed security reports and repair records locally.
+</p>  Self-hosted AI agents for authorized penetration testing, OSINT, incident response and offline recovery. Autonomous VM workflows & lab training. Defense & Incident Response. Verify signed security reports and repair records locally. </p>
 
